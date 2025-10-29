@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oblicz miesięczną ratę</title>
+</head>
+<body>
+
+    <h2>Oblicz miesięczną ratę</h2>
+
+    <div class="form-container">
+        <form id="form" onsubmit="return false;">
+            <div class="form-group">
+                <label><input type="checkbox" id="react" /> Kurs React.js</label>
+                <label><input type="checkbox" id="js" /> Kurs JavaScript</label>
+            </div>
+
+            <div class="form-group">
+                <label for="liczbaRat">Liczba rat:</label>
+                <input type="number" id="liczbaRat" min="1" value="10" />
+            </div>
+
+            <div class="form-group">
+                <label for="miasto">Miasto:</label>
+                <select id="miasto">
+                    <option value="Katowice">Katowice</option>
+                    <option value="Warszawa">Warszawa</option>
+                    <option value="Kraków">Kraków</option>
+                </select>
+            </div>
+
+            <button type="button" onclick="oblicz()">Oblicz</button>
+        </form>
+
+        <div class="wynik" id="wynik"></div>
+    </div>
+    </body>
+</html>
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Kalkulator kosztów montażu</title>
+    <style>
+        body {
+            background-color: #f0d9a7;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        h1 {
+            color: #000;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input[type="number"] {
+            width: 80px;
+            padding: 5px;
+            margin: 5px;
+        }
+
+        .panel-type {
+            margin: 10px 0;
+        }
+
+        button {
+            padding: 5px 15px;
+            background-color: #fff;
+            border: 1px solid #333;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ddd;
+        }
+
+        #wynik {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Kalkulator kosztów montażu</h1>
+
+    <label>Szerokość pomieszczenia [m]:</label>
+    <input type="number" id="szerokosc" min="1" step="0.1">
+    <label>Długość pomieszczenia [m]:</label>
+    <input type="number" id="dlugosc" min="1" step="0.1">
+
+    <div class="panel-type">
+        <p>Typ panelu</p>
+        <label><input type="radio" name="panel" value="laminowane"> Panele laminowane</label><br>
+        <label><input type="radio" name="panel" value="winylowe"> Panele winylowe</label><br>
+        <label><input type="radio" name="panel" value="deska" checked> Deska podłogowa</label>
+    </div>
+    <button onclick="oblicz()">Oblicz</button>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Pole daty i lista</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+
+        input[type="date"] {
+            padding: 5px;
+            font-size: 14px;
+        }
+
+        button {
+            padding: 5px 10px;
+            margin-left: 5px;
+        }
+
+        ol {
+            margin-top: 30px;
+        }
+
+        ol li {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Pole wyboru daty</h2>
+    <form>
+        <label for="data">Wybierz datę:</label>
+        <input type="date" id="data" name="data">
+        <button type="submit">Wyślij</button>
+    </form>
+
+    <h3>Rodzaje kalendarzy</h3>
+    <ol>
+        <li>Słoneczny
+            <ul>
+                <li>Kalendarz Majów</li>
+                <li>Juliański</li>
+                <li>Gregoriański</li>
+            </ul>
+        </li>
+        <li>Księżycowy
+            <ul>
+                <li>Starogrecki</li>
+                <li>Babiloński</li>
+            </ul>
+        </li>
+    </ol>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Witryna internetowa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5e6d0;
+            margin: 0;
+        }
+
+        header {
+            background-color: #8b4513;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .form-container {
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        select, input[type="number"], button {
+            padding: 5px;
+            margin: 5px;
+        }
+
+        main {
+            width: 80%;
+            margin: auto;
+        }
+
+        .produkt {
+            background-color: #f9e9d0;
+            border: 2px solid #d2a679;
+            border-radius: 10px;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+
+        .produkt img {
+            float: left;
+            width: 120px;
+            margin-right: 20px;
+            border-radius: 5px;
+        }
+
+        .produkt h2 {
+            margin: 0;
+            color: #3b1d0f;
+        }
+
+        .produkt p {
+            margin: 5px 0;
+        }
+
+        .cena {
+            text-align: right;
+            font-weight: bold;
+            color: #8b0000;
+        }
+
+        footer {
+            background-color: #8b4513;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        button {
+            background-color: #8b4513;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #a0522d;
+        }
+
+        .clear {
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 style="text-align:left; margin-left:10px;">Witryna internetowa</h2>
+
+    <header>
+        <h1>Obuwie męskie</h1>
+    </header>
+
+    <div class="form-container">
+        <label>Model:</label>
+        <select>
+            <option>O-23-45</option>
+            <option>T-02-44</option>
+            <option>T-03-32</option>
+        </select>
+
+        <label>Rozmiar:</label>
+        <select>
+            <option>40</option>
+            <option>41</option>
+            <option>42</option>
+            <option>43</option>
+        </select>
+
+        <label>Liczba par:</label>
+        <input type="number" min="1" max="10">
+
+        <button>Zamów</button>
+    </div>
+
+    <main>
+        <div class="produkt">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Mens_dress_shoes.jpg" alt="półbuty wizytowe">
+            <h2>PÓŁBUTY WIZYTOWE</h2>
+            <p>Model: P-59-03</p>
+            <p class="cena">Cena: 188.00 zł</p>
+            <div class="clear"></div>
+        </div>
+
+        <div class="produkt">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Mens_boots_brown.jpg" alt="trzewiki sznurowane">
+            <h2>TRZEWIKI SZNUROWANE</h2>
+            <p>Model: T-02-44</p>
+            <p class="cena">Cena: 399.00 zł</p>
+            <div class="clear"></div>
+        </div>
+
+        <div class="produkt">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Slip-on_shoes.jpg" alt="trampki slip on">
+            <h2>TRAMPKI SLIP ON</h2>
+            <p>Model: T-03-32</p>
+            <p class="cena">Cena: 77.99 zł</p>
+            <div class="clear"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Autor strony: 000000000000</p>
+    </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Strona szkoleniowa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="menu">
+            <button class="menu-btn">Strona główna</button>
+            <button class="menu-btn">Szkolenia</button>
+        </div>
+
+        <div class="content">
+            <ul>
+                <li>2021-09-20 Podstawy języka C++</li>
+                <li>2021-09-30 Photoshop dla zaawansowanych</li>
+                <li>2021-10-01 Podstawy języka Python</li>
+                <li>2021-10-07 Systemy operacyjne</li>
+                <li>2021-10-07 Aplikacje Webowe</li>
+                <li>2021-10-15 Python dla zaawansowanych</li>
+                <li>2021-10-21 Technologia druku 3D</li>
+                <li>2021-10-22 PHP - poziom podstawowy</li>
+                <li>2021-11-10 Animacje komputerowe</li>
+                <li>2021-11-15 Administracja systemem Linux</li>
+                <li>2021-11-22 PHP - poziom średniozaawansowany</li>
+                <li>2021-11-28 HTML i CSS dla zaawansowanych</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Pozycyjne systemy liczbowe</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><span class="logo">D</span> Pozycyjne systemy liczbowe</h1>
+        </header>
+
+        <div class="main">
+            <div class="table-section">
+                <table>
+                    <tr><th>HEX</th><th>BIN</th><th>DEC</th></tr>
+                    <tr><td>A</td><td>1010</td><td>10</td></tr>
+                    <tr><td>B</td><td>1011</td><td>11</td></tr>
+                    <tr><td>C</td><td>1100</td><td>12</td></tr>
+                    <tr><td>D</td><td>1101</td><td>13</td></tr>
+                    <tr><td>E</td><td>1110</td><td>14</td></tr>
+                    <tr><td>F</td><td>1111</td><td>15</td></tr>
+                </table>
+            </div>
+
+            <div class="converter">
+                <input type="number" id="decimalInput" placeholder="Wpisz liczbę dziesiętną">
+                <button onclick="convertToBinary()">Przelicz na binarny</button>
+                <p id="result">Brak obliczeń</p>
+            </div>
+
+            <div class="dictionary">
+                <h2>Słowniczek</h2>
+                <h3>Binarny</h3>
+                <p>pozycyjny system liczbowy, w którym podstawą jest liczba 2;
+                   do zapisu liczb potrzebne są tylko dwie cyfry: 0 i 1.</p>
+
+                <h3>Dziesiętny</h3>
+                <p>pozycyjny system liczbowy, w którym podstawą jest liczba 10;
+                   do zapisu liczb stosuje się 10 cyfr: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.</p>
+
+                <h3>Heksadecymalny</h3>
+                <p>pozycyjny system liczbowy, w którym podstawą jest liczba 16.
+                   Do zapisu liczb w tym systemie potrzebne jest szesnaście cyfr.</p>
+            </div>
+        </div>
+
+        <footer>
+            Stronę opracował: 123456789
+        </footer>
+    </div>
+    <!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Wyszukiwarka miast</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header></header>
+
+        <main>
+            <div class="left">
+                <h3>Podaj początek nazwy miasta</h3>
+                <input type="text" id="cityInput" placeholder="np. Gda">
+                <button onclick="searchCities()">Szukaj</button>
+            </div>
+
+            <div class="right">
+                <h3>Wyniki wyszukiwania miast z uwzględnieniem filtra:</h3>
+                <ul id="results"></ul>
+            </div>
+        </main>
+
+        <footer>
+            Egzamin INF.03<br>
+            Autor: 00000000000
+        </footer>
+    </div>
+</body>
+</html>
